@@ -37,3 +37,7 @@ Each model has:
 - `download-urls-firmware.txt` — URLs the firmware flasher downloads from.
 
 Editing those text files re-points existing installs — no app update needed.
+
+## Licence
+
+Proprietary. All rights reserved. Download and use with your own RG devices only; no copying, re-hosting, modification or redistribution. See [LICENSE](LICENSE).
