@@ -1,6 +1,6 @@
 # RG — latest released versions.
 # The app checks this file at startup; a version newer than the installed
 # one shows the "update available" notification.
-Retro Gunner GUI v26.10.22
+Retro Gunner GUI v26.12.07
 Gun Firmware 26.11.12
 USB Firmware 26.11.12
