@@ -2,5 +2,5 @@
 # The app checks this file at startup; a version newer than the installed
 # one shows the "update available" notification.
 Retro Gunner GUI v26.12.23
-Gun Firmware 26.12.14
-USB Firmware 26.12.14
+Gun Firmware 26.12.25
+USB Firmware 26.12.25
