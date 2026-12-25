@@ -3,14 +3,7 @@
 # older ones stay installable from firmware/<model>/versions/<YY.MM.DD>/.
 # <model>    <YY.MM.DD>  <folder on this branch>
 micro_usb    26.12.26    firmware/micro_usb
-micro_usb    26.12.25    firmware/micro_usb/versions/26.12.25
 micro_usb    26.12.14    firmware/micro_usb/versions/26.12.14
-micro_usb    26.12.08    firmware/micro_usb/versions/26.12.08
 usb_c        26.12.26    firmware/usb_c
-usb_c        26.12.25    firmware/usb_c/versions/26.12.25
-usb_c        26.12.24    firmware/usb_c/versions/26.12.24
-usb_c        26.12.23    firmware/usb_c/versions/26.12.23
 usb_c        26.12.14    firmware/usb_c/versions/26.12.14
-usb_c        26.12.08    firmware/usb_c/versions/26.12.08
 usb_c_plus   26.12.14    firmware/usb_c_plus
-usb_c_plus   26.12.08    firmware/usb_c_plus/versions/26.12.08
